@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 -->
 
-[![visitorsCount](https://komarev.com/ghpvc/?username=undavallijagadeesh&color=red&label=VISITORS&style=for-the-badge&abbreviated=true)]()
+<!-- [![visitorsCount](https://komarev.com/ghpvc/?username=undavallijagadeesh&color=red&label=VISITORS&style=for-the-badge&abbreviated=true)]() -->
 
 ## 🌐 Social Profiles:
 [![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagadeeshundavalli)
@@ -34,7 +34,7 @@ Here are some ideas to get you started:
 -->
 [![gmail](https://skillicons.dev/icons?i=gmail)](mailto:20pa1a05h6@vishnu.edu.in)
 [![linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jagadeeshundavalli)
-[![twitter](https://skillicons.dev/icons?i=twitter)](https://x.com/jagadeesh_11)
+<!-- [![twitter](https://skillicons.dev/icons?i=twitter)](https://x.com/jagadeesh_11) -->
 
 
 ## 🔥 Git Stats
