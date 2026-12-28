@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="58%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#123B68"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#7EE787"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="24" fill="url(#grid)"/>
+  <circle cx="1020" cy="145" r="190" fill="#58A6FF" opacity=".07"/>
+
+  <text x="66" y="105" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800">Jagadeesh Undavalli</text>
+  <rect x="68" y="125" width="490" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="68" y="169" fill="#DDEBFA" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Software Engineer</text>
+  <circle cx="253" cy="162" r="4" fill="#58A6FF"/>
+  <text x="271" y="169" fill="#DDEBFA" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Backend · AI · Machine Learning</text>
+  <text x="68" y="213" fill="#9BB8D6" font-family="Consolas, 'Courier New', monospace" font-size="16">Building useful software, one commit at a time.</text>
+
+  <g transform="translate(700 42)">
+    <rect width="438" height="196" rx="14" fill="#08121F" stroke="#6E9BC8" stroke-opacity=".45" stroke-width="1.5"/>
+    <path d="M0 42H438" stroke="#6E9BC8" stroke-opacity=".32"/>
+    <circle cx="22" cy="21" r="5" fill="#FF6B6B"/>
+    <circle cx="42" cy="21" r="5" fill="#FFD166"/>
+    <circle cx="62" cy="21" r="5" fill="#06D6A0"/>
+    <text x="219" y="26" text-anchor="middle" fill="#7892AC" font-family="Consolas, 'Courier New', monospace" font-size="12">developer.java</text>
+
+    <text x="20" y="72" fill="#617B95" font-family="Consolas, 'Courier New', monospace" font-size="13">01</text>
+    <text x="49" y="72" fill="#C792EA" font-family="Consolas, 'Courier New', monospace" font-size="14">class</text>
+    <text x="94" y="72" fill="#82AAFF" font-family="Consolas, 'Courier New', monospace" font-size="14">Developer</text>
+    <text x="180" y="72" fill="#DDEBFA" font-family="Consolas, 'Courier New', monospace" font-size="14">{</text>
+
+    <text x="20" y="99" fill="#617B95" font-family="Consolas, 'Courier New', monospace" font-size="13">02</text>
+    <text x="49" y="99" fill="#C792EA" font-family="Consolas, 'Courier New', monospace" font-size="14">String</text>
+    <text x="104" y="99" fill="#DDEBFA" font-family="Consolas, 'Courier New', monospace" font-size="14">focus =</text>
+    <text x="168" y="99" fill="#C3E88D" font-family="Consolas, 'Courier New', monospace" font-size="14">"Backend + AI"</text>
+    <text x="282" y="99" fill="#DDEBFA" font-family="Consolas, 'Courier New', monospace" font-size="14">;</text>
+
+    <text x="20" y="126" fill="#617B95" font-family="Consolas, 'Courier New', monospace" font-size="13">03</text>
+    <text x="49" y="126" fill="#C792EA" font-family="Consolas, 'Courier New', monospace" font-size="14">void</text>
+    <text x="88" y="126" fill="#82AAFF" font-family="Consolas, 'Courier New', monospace" font-size="14">build</text>
+    <text x="130" y="126" fill="#DDEBFA" font-family="Consolas, 'Courier New', monospace" font-size="14">() {</text>
+
+    <text x="20" y="153" fill="#617B95" font-family="Consolas, 'Courier New', monospace" font-size="13">04</text>
+    <text x="77" y="153" fill="#7EE787" font-family="Consolas, 'Courier New', monospace" font-size="14">shipIdeas();</text>
+
+    <text x="20" y="180" fill="#617B95" font-family="Consolas, 'Courier New', monospace" font-size="13">05</text>
+    <text x="49" y="180" fill="#DDEBFA" font-family="Consolas, 'Courier New', monospace" font-size="14">}</text>
+    <text x="65" y="180" fill="#DDEBFA" font-family="Consolas, 'Courier New', monospace" font-size="14">}</text>
+
+    <rect x="343" y="166" width="8" height="18" rx="1" fill="#58A6FF">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
